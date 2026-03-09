@@ -1,0 +1,5 @@
+baseURL = "https://example.com/"
+title = "我的技术博客"
+languageCode = "zh-cn"
+
+theme = "PaperMod"
